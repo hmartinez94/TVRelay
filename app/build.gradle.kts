@@ -23,8 +23,8 @@ android {
         // the field. The wizard default of 35 would exclude almost all of them.
         minSdk = 24
         targetSdk = 37
-        versionCode = 8
-        versionName = "1.6.0"
+        versionCode = 9
+        versionName = "1.7.0"
 
         // Read from local.properties (gitignored, not versioned). Get a free key
         // at https://www.thetvdb.com/dashboard/account/apikeys
